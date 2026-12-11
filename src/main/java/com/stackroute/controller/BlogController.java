@@ -19,6 +19,8 @@ public class BlogController {
     this.blogService = blogService;
   }
 
+  
+
   @PostMapping("/blog")
   public ResponseEntity<Blog> saveBlog(@RequestBody Blog blog) {
     Blog savedBlog = this.blogService.saveBlog(blog);
